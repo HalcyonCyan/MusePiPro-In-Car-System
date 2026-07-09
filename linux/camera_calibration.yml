@@ -1,0 +1,24 @@
+%YAML:1.0
+---
+image_width: 640
+image_height: 480
+squares_cols: 9
+squares_rows: 12
+inner_corners_cols: 8
+inner_corners_rows: 11
+square_size_m: 2.0000000000000000e-02
+sample_count: 50
+rms_reprojection_error: 3.8110480847150008e+00
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 3.8675157594516440e+02, 0., 2.9694385160566276e+02, 0.,
+       3.8773761928300922e+02, 3.0001989367426540e+02, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -3.3469510068827639e-02, -3.7911316673728684e-01,
+       1.6472296613131085e-02, -2.0992324187020187e-03,
+       6.2498509420571702e-01 ]

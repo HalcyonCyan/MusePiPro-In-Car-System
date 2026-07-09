@@ -1,0 +1,5 @@
+[console_scripts]
+voice-llm = voice_llm.main:main
+voice-llm-bench = voice_llm.bench:main
+voice-llm-check = voice_llm.verify:main
+voice-llm-ui = voice_llm.ui:main

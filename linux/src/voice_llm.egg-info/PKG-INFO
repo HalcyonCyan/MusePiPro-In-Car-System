@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: voice-llm
+Version: 0.1.0
+Summary: A minimal Chinese voice assistant prototype for an intelligent vehicle system.
+Requires-Python: >=3.10
+Requires-Dist: Flask>=3.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: requests>=2.31
+Requires-Dist: sherpa-onnx>=1.10
+Requires-Dist: sounddevice>=0.4
+Requires-Dist: soundfile>=0.12
